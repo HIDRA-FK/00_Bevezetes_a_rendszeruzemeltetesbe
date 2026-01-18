@@ -29,6 +29,7 @@ A fájlok **egymásra épülnek**, ezért ajánlott a számozás szerinti sorren
 
 ## Megjegyzés
 
+NEM KELL FORKOLNI!
 Ez a repository **nem szoftverprojekt**, hanem **oktatási tananyag**.  
 Nem tartalmaz futtatható kódot, kizárólag elméleti jegyzeteket.
 
